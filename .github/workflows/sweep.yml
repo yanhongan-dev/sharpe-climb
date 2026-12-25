@@ -1,0 +1,17 @@
+name: sweep
+on:
+  push:
+    branches: [research-sweep]
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: git worktree add /tmp/head aafda5b
+      - run: node sweep.mjs
