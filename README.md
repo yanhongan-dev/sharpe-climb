@@ -109,3 +109,6 @@ samples, for a reason that holds across the market's regimes, is the kind that c
 [![Built with make.fun](https://make.fun/badge/built.svg)](https://make.fun)
 
 Built for the [Sharpe-ratio climb bounty on make.fun](https://make.fun/bounty/desk-sharpe-climb-20261224).
+[![make.fun](https://make.fun/badge/desk-sharpe-climb-20261224.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224)
+[![rank](https://make.fun/badge/desk-sharpe-climb-20261224/yanhongan-dev/sharpe-climb/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224)
+[![reward](https://make.fun/badge/desk-sharpe-climb-20261224/yanhongan-dev/sharpe-climb/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224)
