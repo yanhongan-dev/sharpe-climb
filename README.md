@@ -103,3 +103,9 @@ samples, for a reason that holds across the market's regimes, is the kind that c
 - `data/samples/`: the public sample paths.
 - `DESIGN.md`: the contract.
 - `NOTICE.md`: where the data comes from.
+
+[![make.fun bounty](https://make.fun/badge/bounty/desk-sharpe-climb-20261224.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224)
+[![make.fun](https://make.fun/badge/make.svg)](https://make.fun)
+[![Built with make.fun](https://make.fun/badge/built.svg)](https://make.fun)
+
+Built for the [Sharpe-ratio climb bounty on make.fun](https://make.fun/bounty/desk-sharpe-climb-20261224).
